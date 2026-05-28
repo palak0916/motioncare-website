@@ -1,0 +1,122 @@
+.testi-section{padding:72px 8%}
+/* RATING BAR */
+.rating-bar
+{ display:grid;
+  grid-template-columns:auto 1px 1fr;
+  gap:48px;
+  align-items:center;
+  background:var(--white);
+  border-radius:var(--radius-lg);
+  padding:36px 40px;
+  margin-bottom:48px;
+  border:1px solid var(--border);
+  box-shadow:var(--shadow-sm)}
+.rb-score
+{display:flex;
+  align-items:center;
+  gap:20px}
+.rb-big
+{font-family:'Playfair Display',serif;
+  font-size:4.5rem;
+  font-weight:700;
+  color:var(--gold);
+  line-height:1}
+.rb-info
+{font-size:0.88rem;
+  color:var(--text-mid)}
+.rb-stars
+{font-size:1.4rem;
+  color:#f5a623;
+  margin-bottom:4px;
+  letter-spacing:2px}
+.rb-divider
+{background:var(--border);
+  height:100%}
+.rb-breakdown
+{display:flex;
+  flex-direction:column;
+  gap:8px}
+.rbb-row
+{display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:0.82rem}
+.rbb-row>span
+{min-width:30px;
+  color:var(--text-mid)}
+.rbb-bar
+{flex:1;
+  height:6px;
+  background:var(--off-white);
+  border-radius:3px;
+  overflow:hidden}
+.rbb-fill
+{height:100%;
+  background:var(--gold);
+  border-radius:3px;
+  transition:width 1s ease}
+.f-low{background:#ddd}
+
+/* TESTIMONIAL CARDS */
+.testi-grid
+{display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px}
+.tc2
+{background:var(--white);
+  border-radius:var(--radius);
+  padding:28px;
+  border:1.5px solid var(--border);
+  transition:box-shadow .3s,transform .3s,border-color .3s}
+.tc2:hover
+{box-shadow:var(--shadow);
+  transform:translateY(-4px);
+  border-color:rgba(201,168,76,0.3)}
+.tc2-top
+{display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:14px}
+.tc2-stars
+{color:#f5a623;
+  font-size:1rem;
+  letter-spacing:2px}
+.tc2-date
+{font-size:0.75rem;
+  color:var(--text-soft)}
+.tc2 p
+{font-size:0.88rem;
+  font-style:italic;
+  color:var(--text-mid);
+  margin-bottom:20px;
+  line-height:1.75}
+.tc2-auth
+{display:flex;
+  align-items:center;
+  gap:12px}
+.tc2-av
+{width:40px;
+  height:40px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-weight:700;
+  font-size:0.78rem;
+  flex-shrink:0}
+.tc2-auth strong
+{display:block;
+  font-size:0.88rem;
+  color:var(--navy)}
+.tc2-auth small
+{font-size:0.75rem;
+  color:var(--text-soft)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px)
+{
+  .testi-grid{grid-template-columns:1fr}
+  .rating-bar{grid-template-columns:1fr;gap:24px}
+  .rb-divider{display:none}
+}

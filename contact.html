@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Contact &amp; Book – MotionCare Physiotherapy Clinic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="global.css"/>
+<link rel="stylesheet" href="contact.css"/>
+<!-- EmailJS SDK — required for form-to-email delivery -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body data-page="contact">
+
+<div class="page-content">
+
+  <div class="page-banner">
+    <span class="sec-eyebrow">Get In Touch</span>
+    <h1>Book Your <em>Appointment</em></h1>
+    <p>Clinic visit or home visit — we respond within 2 hours.</p>
+  </div>
+
+  <section class="contact-section">
+    <!-- Form -->
+    <div class="contact-form">
+      <h3>Appointment Request</h3>
+      <div class="appt-type-toggle">
+        <button class="att active" id="attClinic" onclick="setApptType('clinic')">🏥 Clinic Visit</button>
+        <button class="att" id="attHome" onclick="setApptType('home')">🏠 Home Visit</button>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Full Name *</label><input class="fi" placeholder="Your full name" id="fname"/></div>
+        <div class="form-group"><label>Phone *</label><input class="fi" placeholder="+91 XXXXX XXXXX" id="fphone"/></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Email</label><input class="fi" placeholder="your@email.com" id="femail"/></div>
+        <div class="form-group"><label>Age</label><input class="fi" placeholder="Patient age" id="fage"/></div>
+      </div>
+      <div class="form-group">
+        <label>Specialist / Department</label>
+        <select class="fi" id="fspec">
+          <option>Any Available Specialist</option>
+          <option>Dr. Deepak Sharma (Orthopaedics / Lead)</option>
+          <option>Dr. Priya Kohli (Sports Rehab)</option>
+          <option>Dr. Rahul Verma (Neurological)</option>
+          <option>Dr. Anita Mehta (Paediatric)</option>
+          <option>Dr. Sandeep Singh (Electrotherapy)</option>
+          <option>Dr. Neha Kapoor (Women's Health)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Condition / Reason for Visit *</label>
+        <input class="fi" placeholder="e.g., Lower back pain, post-knee surgery rehab..." id="fcond"/>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Preferred Date</label><input class="fi" type="date" id="fdate"/></div>
+        <div class="form-group"><label>Preferred Time</label>
+          <select class="fi" id="ftime">
+            <option>9:00 AM – 10:00 AM</option>
+            <option>10:00 AM – 11:00 AM</option>
+            <option>11:00 AM – 12:00 PM</option>
+            <option>12:00 PM – 1:00 PM</option>
+            <option>2:00 PM – 3:00 PM</option>
+            <option>3:00 PM – 4:00 PM</option>
+            <option>4:00 PM – 5:00 PM</option>
+            <option>5:00 PM – 6:00 PM</option>
+            <option>6:00 PM – 7:00 PM</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group home-only" id="homeAddr" style="display:none">
+        <label>Home Address (for home visit)</label>
+        <textarea class="fi" rows="2" placeholder="Full address for home visit..."></textarea>
+      </div>
+      <div class="form-group">
+        <label>Additional Notes</label>
+        <textarea class="fi" rows="3" placeholder="Any medical history, previous reports, special requirements..."></textarea>
+      </div>
+      <button class="btn-gold full" onclick="submitForm()">Confirm Appointment →</button>
+      <div id="form-msg" class="form-success" style="display:none">
+        ✅ <strong>Appointment Request Received!</strong> Our team will call you within 2 hours to confirm your booking.
+      </div>
+    </div>
+
+    <!-- Info Panel -->
+    <div class="contact-info">
+      <div class="ci-block">
+        <h3>Clinic Information</h3>
+        <div class="ci-row"><div class="ci-ic">📍</div><div><strong>Address</strong><p>#102 Harinder Nagar near sirhind road<br/>Tripuri town, Patiala, Punjab</p></div></div>
+        <div class="ci-row"><div class="ci-ic">📞</div><div><strong>Phone / WhatsApp</strong><p>+91 7986821884</p><a class="small-link" href="tel:+917986821884">Call Now →</a></div></div>
+        <div class="ci-row"><div class="ci-ic">✉️</div><div><strong>Email</strong><p>nischeyphysiotherapy@gmail.com</p></div></div>
+        <div class="ci-row"><div class="ci-ic">🕐</div><div><strong>Hours</strong><p>Mon–Sat: 9 AM – 7 PM<br/>Sun: 10 AM – 2 PM (by appt.)</p></div></div>
+      </div>
+    
+      <div class="home-visit-info">
+        <h4>🏠 Home Visit Coverage</h4>
+        <p>We cover Patiala , Rajpura, Sangrur, Sanaur, Zirakpur and surrounding towns. Home visits available all 7 days of the week.</p>
+        <div class="hvi-tags"><span>Patiala</span><span>Rajpura</span><span>Sangrur</span><span>Sanaur</span><span>Zirakpur</span></div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- end .page-content -->
+<script src="shared-layout.js"></script>
+<script src="global.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>
